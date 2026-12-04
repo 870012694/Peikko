@@ -2,6 +2,7 @@
 from forest import enter_forest
 from shop_dev import open_shop
 
+print("JEE JEE!")
 print("Welcome to play very very funny game")
 print("this is new branch")
 choice = input("Choose: ")
